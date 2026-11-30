@@ -1,0 +1,9 @@
+,Missing,Min,Median,Max
+vehicle_age_years,55,0.8,5.9,15.0
+mileage_km,88,3068.0,65514.5,257163.0
+engine_power_hp,66,70.0,131.0,312.0
+engine_size_l,44,1.1,2.1,4.2
+fuel_efficiency_km_per_l,77,6.5,19.1,24.0
+condition_score,55,35.2,82.9,98.0
+selling_price_usd,0,26939.0,40881.5,58713.0
+premium_vehicle,0,0.0,0.0,1.0
