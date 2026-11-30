@@ -1,0 +1,150 @@
+{
+  "n_samples": 668,
+  "class_counts": {
+    "0": 423,
+    "1": 245
+  },
+  "split": {
+    "train": [
+      317,
+      184
+    ],
+    "test": [
+      106,
+      61
+    ]
+  },
+  "lower_q": 0.6159699122792341,
+  "upper_q": 1.0032225885877384,
+  "lower_r": 0.7848375069269015,
+  "upper_r": 1.001609998246692,
+  "train_errors": 51,
+  "train_accuracy": 0.8982035928143712,
+  "train_f1": 0.8579387186629527,
+  "test_metrics": {
+    "accuracy": 0.8323,
+    "precision": 0.7705,
+    "recall": 0.7705,
+    "f1": 0.7705,
+    "confusion_matrix": [
+      [
+        92,
+        14
+      ],
+      [
+        14,
+        47
+      ]
+    ],
+    "false_positive_rate": 0.1321,
+    "false_negative_rate": 0.2295
+  },
+  "bootstrap": {
+    "accuracy_ci": [
+      0.7725,
+      0.8862
+    ],
+    "f1_ci": [
+      0.6852,
+      0.8457
+    ]
+  },
+  "comparison": [
+    {
+      "model": "Annulus (2 parameters)",
+      "cv_accuracy": 0.8803,
+      "cv_accuracy_sd": 0.0303,
+      "cv_balanced_accuracy": 0.8633,
+      "cv_f1": 0.83,
+      "cv_average_precision": 0.8942
+    },
+    {
+      "model": "Circle, inside (1 parameter)",
+      "cv_accuracy": 0.6327,
+      "cv_accuracy_sd": 0.0039,
+      "cv_balanced_accuracy": 0.5011,
+      "cv_f1": 0.0105,
+      "cv_average_precision": 0.3464
+    },
+    {
+      "model": "Circle, outside (1 parameter)",
+      "cv_accuracy": 0.6267,
+      "cv_accuracy_sd": 0.0238,
+      "cv_balanced_accuracy": 0.6466,
+      "cv_f1": 0.5102,
+      "cv_average_precision": 0.3579
+    },
+    {
+      "model": "Logistic regression",
+      "cv_accuracy": 0.6327,
+      "cv_accuracy_sd": 0.0039,
+      "cv_balanced_accuracy": 0.5,
+      "cv_f1": 0.0,
+      "cv_average_precision": 0.3497
+    },
+    {
+      "model": "Quadratic logistic",
+      "cv_accuracy": 0.6307,
+      "cv_accuracy_sd": 0.0015,
+      "cv_balanced_accuracy": 0.4984,
+      "cv_f1": 0.0,
+      "cv_average_precision": 0.3494
+    },
+    {
+      "model": "Decision tree (depth 2)",
+      "cv_accuracy": 0.6607,
+      "cv_accuracy_sd": 0.0203,
+      "cv_balanced_accuracy": 0.5549,
+      "cv_f1": 0.2476,
+      "cv_average_precision": 0.4213
+    },
+    {
+      "model": "k-NN (k = 15)",
+      "cv_accuracy": 0.7564,
+      "cv_accuracy_sd": 0.0577,
+      "cv_balanced_accuracy": 0.7447,
+      "cv_f1": 0.6817,
+      "cv_average_precision": 0.7016
+    }
+  ],
+  "repeated_cv": {
+    "accuracy_mean": 0.8794356435643566,
+    "accuracy_sd": 0.030099031070862814,
+    "f1_mean": 0.8261377075281087,
+    "f1_sd": 0.044573476196789294
+  },
+  "fold_radii_mean": [
+    0.7842,
+    0.9895
+  ],
+  "fold_radii_sd": [
+    0.0018,
+    0.015
+  ],
+  "error_table": [
+    {
+      "distance_to_boundary": "0.00-0.05",
+      "n_test": 52,
+      "errors": 18,
+      "error_rate": 0.346
+    },
+    {
+      "distance_to_boundary": "0.05-0.10",
+      "n_test": 52,
+      "errors": 4,
+      "error_rate": 0.077
+    },
+    {
+      "distance_to_boundary": "0.10-0.25",
+      "n_test": 60,
+      "errors": 5,
+      "error_rate": 0.083
+    },
+    {
+      "distance_to_boundary": ">= 0.25",
+      "n_test": 3,
+      "errors": 1,
+      "error_rate": 0.333
+    }
+  ]
+}
