@@ -1,0 +1,288 @@
+{
+  "n_samples": 2200,
+  "missing_cells": 385,
+  "rows_with_missing": 359,
+  "premium_rate": 0.12,
+  "train_correlations": {
+    "age_mileage": 0.849,
+    "age_condition": -0.812,
+    "power_size": 0.646,
+    "size_efficiency": -0.439,
+    "features_vs_premium": [
+      0.189,
+      0.442
+    ],
+    "features_vs_price": [
+      0.227,
+      0.528
+    ]
+  },
+  "extreme_value_counts": {
+    "fuel_efficiency <= 10 km/L": 12,
+    "specific output > 120 hp/L": 9,
+    "engine_size >= 3.5 L": 9,
+    "condition_score < 50": 10,
+    "vehicle_age < 1 yr": 3,
+    "mileage < 10,000 km": 8
+  },
+  "split": {
+    "train": [
+      1452,
+      198
+    ],
+    "test": [
+      484,
+      66
+    ]
+  },
+  "feature_ablation_cv_f1": {
+    "all_6": [
+      0.6233766233766234,
+      0.47619047619047616,
+      0.6363636363636364,
+      0.647887323943662,
+      0.6567164179104478
+    ],
+    "no_engine_size": [
+      0.6666666666666666,
+      0.48484848484848486,
+      0.5970149253731343,
+      0.6,
+      0.6176470588235294
+    ]
+  },
+  "model_comparison_cv_f1": {
+    "Logistic regression": [
+      0.5846153846153846,
+      0.5454545454545454,
+      0.5970149253731343,
+      0.6363636363636364,
+      0.6086956521739131
+    ],
+    "Decision tree (depth 4)": [
+      0.6133333333333333,
+      0.35714285714285715,
+      0.6086956521739131,
+      0.6111111111111112,
+      0.5555555555555556
+    ],
+    "k-NN (k = 15)": [
+      0.547945205479452,
+      0.5151515151515151,
+      0.625,
+      0.6363636363636364,
+      0.59375
+    ],
+    "Random forest": [
+      0.6233766233766234,
+      0.47619047619047616,
+      0.6363636363636364,
+      0.647887323943662,
+      0.6567164179104478
+    ]
+  },
+  "baseline": {
+    "accuracy": 0.9036,
+    "balanced_accuracy": 0.7097,
+    "precision": 0.6383,
+    "recall": 0.4545,
+    "f1": 0.531,
+    "roc_auc": 0.8855,
+    "average_precision": 0.6106,
+    "confusion_matrix": [
+      [
+        467,
+        17
+      ],
+      [
+        36,
+        30
+      ]
+    ]
+  },
+  "baseline_f1_bootstrap": [
+    0.4045,
+    0.6316
+  ],
+  "smote": {
+    "accuracy": 0.9018,
+    "balanced_accuracy": 0.7676,
+    "precision": 0.5909,
+    "recall": 0.5909,
+    "f1": 0.5909,
+    "roc_auc": 0.8902,
+    "average_precision": 0.5555,
+    "confusion_matrix": [
+      [
+        457,
+        27
+      ],
+      [
+        27,
+        39
+      ]
+    ]
+  },
+  "smote_f1_bootstrap": [
+    0.4793,
+    0.6857
+  ],
+  "f1_difference_bootstrap": [
+    -0.0179,
+    0.1453
+  ],
+  "smote_ratio_cv": {
+    "baseline": [
+      0.6233766233766234,
+      0.47619047619047616,
+      0.6363636363636364,
+      0.647887323943662,
+      0.6567164179104478
+    ],
+    "ratio_05": [
+      0.6136363636363636,
+      0.5925925925925926,
+      0.6133333333333333,
+      0.6329113924050633,
+      0.6511627906976745
+    ],
+    "ratio_075": [
+      0.6086956521739131,
+      0.5609756097560976,
+      0.6172839506172839,
+      0.6341463414634146,
+      0.6666666666666666
+    ],
+    "ratio_10": [
+      0.6153846153846154,
+      0.5238095238095238,
+      0.6172839506172839,
+      0.627906976744186,
+      0.6593406593406593
+    ]
+  },
+  "region_threshold": 48485.200000000004,
+  "region_counts": {
+    "train": 165,
+    "test": 50
+  },
+  "region_sensitivity": {
+    "0.8": {
+      "tau": 45597.4,
+      "n": 109,
+      "baseline_mae": 3974.9805303411285,
+      "smogn_mae": 2757.11472640752
+    },
+    "0.9": {
+      "tau": 48485.200000000004,
+      "n": 50,
+      "baseline_mae": 5347.114191121609,
+      "smogn_mae": 3282.1984481010318
+    },
+    "0.95": {
+      "tau": 50913.99999999999,
+      "n": 28,
+      "baseline_mae": 6504.480882309251,
+      "smogn_mae": 4161.774460198151
+    }
+  },
+  "regression_baseline": {
+    "overall": {
+      "n": 550,
+      "r2": 0.56,
+      "rmse": 3546.23,
+      "mae": 2720.35,
+      "bias": -129.55,
+      "share_underpredicted": 0.49
+    },
+    "region": {
+      "n": 50,
+      "r2": -5.48,
+      "rmse": 6002.14,
+      "mae": 5347.11,
+      "bias": -5347.11,
+      "share_underpredicted": 1.0
+    }
+  },
+  "smogn": {
+    "multiplier": 6,
+    "n_interp": 474,
+    "n_noise": 516,
+    "cv_rows": {
+      "1": {
+        "region_mae_mean": 3844.326383717188,
+        "region_mae_sd": 203.550472806669,
+        "overall_rmse_mean": 3547.7414240559438
+      },
+      "2": {
+        "region_mae_mean": 3355.1457490594207,
+        "region_mae_sd": 155.06386324132475,
+        "overall_rmse_mean": 3614.4710721832807
+      },
+      "3": {
+        "region_mae_mean": 3057.376222658123,
+        "region_mae_sd": 121.58884106279618,
+        "overall_rmse_mean": 3681.508727963559
+      },
+      "4": {
+        "region_mae_mean": 2870.620848602058,
+        "region_mae_sd": 102.15727786095493,
+        "overall_rmse_mean": 3741.2089258005117
+      },
+      "5": {
+        "region_mae_mean": 2740.193116822223,
+        "region_mae_sd": 79.16615857635588,
+        "overall_rmse_mean": 3792.8256550686137
+      },
+      "6": {
+        "region_mae_mean": 2659.4515501233923,
+        "region_mae_sd": 65.63211749232883,
+        "overall_rmse_mean": 3832.874712051425
+      },
+      "7": {
+        "region_mae_mean": 2576.190314064628,
+        "region_mae_sd": 57.46512735835506,
+        "overall_rmse_mean": 3878.096045192394
+      },
+      "8": {
+        "region_mae_mean": 2527.5270539373187,
+        "region_mae_sd": 49.14502800467132,
+        "overall_rmse_mean": 3911.913256256351
+      },
+      "9": {
+        "region_mae_mean": 2475.139568233763,
+        "region_mae_sd": 51.18304689316588,
+        "overall_rmse_mean": 3946.5773586649666
+      },
+      "10": {
+        "region_mae_mean": 2437.475889207063,
+        "region_mae_sd": 46.13880506783684,
+        "overall_rmse_mean": 3984.2885066656686
+      }
+    },
+    "baseline_cv": {
+      "region_mae_mean": 4697.7447583187195,
+      "region_mae_sd": 237.9230239984267,
+      "overall_rmse_mean": 3508.372254627831
+    },
+    "overall": {
+      "n": 550,
+      "r2": 0.49,
+      "rmse": 3826.76,
+      "mae": 3008.23,
+      "bias": 1057.29,
+      "share_underpredicted": 0.36
+    },
+    "region": {
+      "n": 50,
+      "r2": -2.18,
+      "rmse": 4201.59,
+      "mae": 3282.2,
+      "bias": -2823.11,
+      "share_underpredicted": 0.8
+    },
+    "duplicate_synthetic_rows": 29,
+    "duplicate_synthetic_full_precision": 0,
+    "duplicate_synthetic_xy_full_precision": 0
+  }
+}
