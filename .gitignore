@@ -1,0 +1,17 @@
+# Python
+.venv/
+.venv-broken-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local scratch
+tmp/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
