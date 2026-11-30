@@ -1,0 +1,8 @@
+model,cv_accuracy,cv_accuracy_sd,cv_balanced_accuracy,cv_f1,cv_average_precision
+Annulus (2 parameters),0.8803,0.0303,0.8633,0.83,0.8942
+"Circle, inside (1 parameter)",0.6327,0.0039,0.5011,0.0105,0.3464
+"Circle, outside (1 parameter)",0.6267,0.0238,0.6466,0.5102,0.3579
+Logistic regression,0.6327,0.0039,0.5,0.0,0.3497
+Quadratic logistic,0.6307,0.0015,0.4984,0.0,0.3494
+Decision tree (depth 2),0.6607,0.0203,0.5549,0.2476,0.4213
+k-NN (k = 15),0.7564,0.0577,0.7447,0.6817,0.7016
