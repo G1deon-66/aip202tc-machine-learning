@@ -1,0 +1,9 @@
+Metric,Baseline,SMOGN-style
+R² (overall),0.563,0.491
+"RMSE (overall, USD)",3546.0,3827.0
+"MAE (overall, USD)",2720.0,3008.0
+"RMSE (region, USD)",6002.0,4202.0
+"MAE (region, USD)",5347.0,3282.0
+R² (region) *,-5.5,-2.2
+"Bias (region, USD)",-5347.0,-2823.0
+Underpredicted in region,100%,80%
