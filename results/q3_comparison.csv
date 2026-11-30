@@ -1,0 +1,6 @@
+method,min_z,x,y,fit_quality
+Kernel ridge (RBF),-17.149,71.87,28.13,CV RMSE 0.0031
+Gaussian dip (local),-17.222,71.86,28.14,shell resid 0.0006
+Local quadratic (h=4),-15.292,71.8,28.23,local curvature
+k-NN (k=5),-13.313,77.58,29.2,CV RMSE 0.2598
+Polynomial (deg 8),-9.396,71.94,28.11,CV RMSE 0.8049
